@@ -2,7 +2,7 @@
 
 > Research Paper
 
-[![DOI](https://zenodo.org/badge/DOI/unknown.svg)](https://doi.org) 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18398766.svg)](https://doi.org/10.5281/zenodo.18398766) 
 [![Author](https://img.shields.io/badge/Author-F._Dion%2C_Ph.D.-blue)](https://www.fdion.phd/)
 
 ---
