@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-06-02
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398766
 **Subject:** Consciousness Studies
@@ -179,4 +179,4 @@ This paper introduced the [The Quantum Observer and Mind Collapse](https://doi.o
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Quantum Observer and Mind Collapse*. TUOS Press. [https://doi.org/10.5281/zenodo.18398766](https://doi.org/10.5281/zenodo.18398766). ORCID: 0009-0008-2558-4897.
+Dion Fryson, Ph.D. (2024). *The Quantum Observer and Mind Collapse*. TUOS Press. [https://doi.org/10.5281/zenodo.18398766](https://doi.org/10.5281/zenodo.18398766). ORCID: 0009-0008-2558-4897.
